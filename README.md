@@ -25,7 +25,7 @@ patdyn/
 
 ```toml
 [dependencies]
-patdyn = { path = "../patdyn/src" }
+patdyn = { github = "pat-language/patdyn", tag = "v0.1.0" }
 ```
 
 ```pat
