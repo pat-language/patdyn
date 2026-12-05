@@ -1,0 +1,7 @@
+# the tests import the library as a program depending on it does
+[package]
+name = "patdyn_tests"
+entry = "test_dyn.pat"
+
+[dependencies]
+patdyn = { path = "../src" }

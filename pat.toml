@@ -1,0 +1,9 @@
+[package]
+name = "patdyn"
+entry = "src/patdyn.pat"
+description = "Dynamic calls and box walking for pat frameworks (the compiled modes)"
+
+[pat]
+commit = "92eaace"
+
+[dependencies]
