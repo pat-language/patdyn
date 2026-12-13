@@ -4,7 +4,7 @@ entry = "src/patdyn.pat"
 description = "Dynamic calls and box walking for pat frameworks (the compiled modes)"
 
 [pat]
-commit = "96f17a4"
+commit = "d2c2378"
 version = "0.7.4"         # the oldest pat it supports
 
 [dependencies]
